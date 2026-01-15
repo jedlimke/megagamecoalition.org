@@ -2,8 +2,8 @@ title: The Megagame Coalition
 email: info@megagamecoalition.com
 description: >-
   Bylaws, policies, and forms for MGC.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site
+baseurl: "/megagamecoalition.org" # the subpath of your site, e.g. /blog
+url: "https://jedlimke.github.io" # the base hostname & protocol for your site
 
 # Minima theme v2.5.0
 theme: minima
