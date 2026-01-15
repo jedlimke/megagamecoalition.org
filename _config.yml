@@ -1,0 +1,33 @@
+title: The Megagame Coalition
+email: info@megagamecoalition.com
+description: >-
+  Bylaws, policies, and forms for MGC.
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "" # the base hostname & protocol for your site
+
+# Minima theme v2.5.0
+theme: minima
+sass:
+  style: compressed
+  load_paths:
+    - assets
+
+# Exclude internal files from site
+exclude:
+  - README.md
+  - notes.md
+
+# Minima config (see https://github.com/jekyll/minima/blob/v2.5.0/README.md)
+minima:
+  skin: solarized
+  social_links:
+    - { platform: discord, user_url: "http://discord.gg/X4JtPyXFZr" }
+    - { platform: facebook, user_url: "https://www.facebook.com/megagamecoalition" }
+    - { platform: mailchimp, user_url: "http://eepurl.com/gruHXb" }
+    - { platform: email, user_url: "info@megagamecoalition.com" }
+
+# Only show these pages in the top navigation
+header_pages:
+  - governance/index.md
+  - policies/index.md
+  - forms/index.md
