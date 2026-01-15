@@ -1,8 +1,7 @@
 source "https://rubygems.org"
-gem "jekyll", "~> 3.9.0"
-gem "minima", "2.5.0"
-gem "kramdown-parser-gfm"
-gem "csv"
-gem "base64"
-gem "bigdecimal"
-gem "webrick"
+
+# Use the github-pages gem for consistency with GitHub Pages
+gem "github-pages", "~> 231", group: :jekyll_plugins
+
+# Local development server
+gem "webrick", "~> 1.8"
